@@ -1,0 +1,1 @@
+p='/input/';f=require('fs');i=f.readdirSync(p)[0];s=f.readFileSync(p+i)+'';s=s.replace(/\r/g,'');r=(m,c)=>c?m.length+c:'';f.writeFileSync('/output/'+i.slice(0,-2)+'out',s.replace(/\d+\n|(.)\1*/g,r))
